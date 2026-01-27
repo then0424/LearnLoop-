@@ -4,7 +4,7 @@ We are **Coffee Jazz & Tea Leaf** consisting of Jess, Hui Qi and Yick Jing. This
 
 The framework of LearnLoop can be accessed below:
 
-📑 [Presentation Slides](https://github.com/jesshohohoho/learnyloopy)  
+📑 [Learny Loopy](https://github.com/jesshohohoho/learnyloopy)  
 
 
 ## Team Members
